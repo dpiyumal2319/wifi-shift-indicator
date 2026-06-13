@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.wifi-shift-indicator" path="/org/gnome/shell/extensions/wifi-shift-indicator/">
+    <key name="refresh-interval" type="u">
+      <default>5</default>
+      <range min="1" max="60"/>
+      <summary>Refresh interval in seconds</summary>
+      <description>How often the panel label and usage counters update.</description>
+    </key>
+    <key name="show-usage" type="b">
+      <default>true</default>
+      <summary>Show session usage in the panel</summary>
+      <description>When enabled, show total session usage beside the Wi-Fi name.</description>
+    </key>
+    <key name="schedules" type="as">
+      <default>[]</default>
+      <summary>Scheduled Wi-Fi switches</summary>
+      <description>JSON encoded schedule entries with time, connectionName, and enabled fields.</description>
+    </key>
+  </schema>
+</schemalist>

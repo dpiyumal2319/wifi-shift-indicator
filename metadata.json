@@ -1,0 +1,11 @@
+{
+  "uuid": "wifi-shift-indicator@dpiyumal2319.github.com",
+  "name": "Wi-Fi Shift Indicator",
+  "description": "Shows the current Wi-Fi network and session usage, with personal-use scheduled switching between saved Wi-Fi profiles.",
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.wifi-shift-indicator",
+  "url": "https://github.com/dpiyumal2319/wifi-shift-indicator",
+  "version": 1
+}
